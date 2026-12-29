@@ -1,6 +1,6 @@
 # SB-24 Strix (preview)
 
-A new two seat stealth bomber for Nuclear Option. This is an unofficial fan mod, not made or endorsed by Shockfront Studios.
+A two seat stealth bomber for Nuclear Option.
 
 > **Made entirely by AI.** The 3D model, textures, code, sounds and texts of this mod were all made with AI. I chose the direction, gave feedback, test flew it and decided what went in.
 >
